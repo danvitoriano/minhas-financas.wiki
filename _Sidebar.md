@@ -1,0 +1,6 @@
+* [Home](https://github.com/danvitoriano/minhas-financas/wiki/)
+* [Contribuindo](https://github.com/danvitoriano/minhas-financas/wiki/Contribuindo)
+* [Ajuda](https://github.com/danvitoriano/minhas-financas/wiki/Ajuda)
+    * [Github](https://github.com/danvitoriano/minhas-financas/wiki/Github)
+    * [Git](https://github.com/danvitoriano/minhas-financas/wiki/Git)
+* [Código de Conduta](https://github.com/danvitoriano/minhas-financas/wiki/Código-de-Conduta)
