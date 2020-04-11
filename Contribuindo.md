@@ -1,9 +1,7 @@
 Para contribuir com o projeto open source é muito fácil. Siga os passos seguintes e melhore a nossa aplicação de código compartilhado. 
 
 ## Sobre o projeto
-Todo o progresso feito em sala de aula com os Hands-On de A até G foram separados em branches. Porém, para esta avaliação, promovemos algumas alterações nas branches para facilitar nosso desenvolvimento. 
-
-O conteúdo inicial dos Hands-On estava na branch `master` e o conteúdo final estava na branch `modules`. Movemos o conteúdo inicial da branch `master` para uma nova branch chamada `client`. O conteúdo final que estava na branch `modules` foi mesclado para a branch `master`, ou seja, agora, a branch `master` possui o conteúdo final do Hands-On e é a partir dela que iniciaremos as branches do nosso projeto _open source_. Veja mais sobre **Criando uma branch para a minha Issue** adiante. 
+Todo o progresso feito em aula com os Hands-On está na branch `master`. Ela possui o conteúdo final e é a partir dela que iniciaremos as branches do nosso projeto _open source_. Veja mais sobre **Criando uma branch para a minha Issue** adiante. 
 
 ## Escolhendo uma Issue
 O primeiro passo é escolher uma _Issue_ aberta e atribuí-la para você ou seu grupo. 
@@ -33,7 +31,7 @@ Como dito anteriormente, o código inicial do nosso projeto open source agora es
 
 Ao assumir uma _Issue_ dando _Assigned_ para os usuários do seu grupo, e a colocando em _In Progress_ na aba _Projects_, o próximo passo é criar uma branch a partir da `master` com o nome da sua _Issue_. Todo o código que vai solucionar o problema da sua _Issue_ ficará na branch de mesmo nome, para que ao final você abra uma _Pull Request_ para a `master`, com a finalidade de mesclarmos os códigos e a nossa aplicação _open source_ receba sua contribuição de forma definitiva na `master`. 
 
-> Para saber mais sobre **Branches**, **Merge**, **Pull Request** e outros tópicos relacionados ao Git e Github, consulte o item [Ajuda](https://github.com/danvitoriano/negociacoes/wiki/Ajuda) da nossa Wiki.
+> Para saber mais sobre **Branches**, **Merge**, **Pull Request** e outros tópicos relacionados ao Git e Github, consulte o item [Ajuda](https://github.com/danvitoriano/minhas-financas/wiki/Ajuda) da nossa Wiki.
 
 ### Passos para criar branch da sua Issue
 
@@ -42,7 +40,7 @@ Ao assumir uma _Issue_ dando _Assigned_ para os usuários do seu grupo, e a colo
 3. Crie a branch para sua _Issue_ com o comando `git checkout -b issue-numero`, ou seja, o nome da sua branch deve ser o numero da sua Issue no Github.
 4. Pronto, você já está na branch da sua issue e já pode resolver seu código. Lembre sempre de publicar suas atualizações e salvá-las no repositório remoto com a sequência de comandos: `git add .`, `git commit -m "Descrição do que está sendo salvo" e "git push origin issue-numero".
 
-> Para saber mais sobre **Checkout**, **Add**, **Commit**, **Push** e outros tópicos relacionados ao Git e Github, consulte o item [Ajuda](https://github.com/danvitoriano/negociacoes/wiki/Ajuda) da nossa Wiki.
+> Para saber mais sobre **Checkout**, **Add**, **Commit**, **Push** e outros tópicos relacionados ao Git e Github, consulte o item [Ajuda](https://github.com/danvitoriano/minhas-financas/wiki/Ajuda) da nossa Wiki.
 
 ## Pull Request: enviando sua branch para a master
 
@@ -61,7 +59,7 @@ Este processo pode ser feito por comandos via terminal, mas é mais fácil fazer
 7. No título informe o nome e número da sua _issue_. Descreva resumidamente as alterações que sua _Pull Request_ propõe para solucionar a _issue_ e informe o número da _issue_ na descrição usando o código markdown `#` + o número da _issue_ para que a sua _Pull Request_ seja linkada com a aba _Projects_ e posso aparecer com disponível para revisão.
 8. Após a descrição e revisão, clique no botão **_Create pull request_**.
 
-> Para saber mais sobre **Pull Request** e outros tópicos relacionados ao Git e Github, consulte o item [Ajuda](https://github.com/danvitoriano/negociacoes/wiki/Ajuda) da nossa Wiki.
+> Para saber mais sobre **Pull Request** e outros tópicos relacionados ao Git e Github, consulte o item [Ajuda](https://github.com/danvitoriano/minhas-financas/wiki/Ajuda) da nossa Wiki.
 
 ## Code Review: código revisado por outros contribuidores
 
