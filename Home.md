@@ -15,10 +15,9 @@ MBA FIAP FULL STACK DEVELOPER.
 - Cada issue pode ter no máximo 4 pessoas responsáveis
 - As 4 primeiras pessoas que demonstrarem interesse em assumir uma issue, deixando seu comentário, formarão automaticamente um grupo.
 - Você só pode demonstrar interesse em uma issue
-- Comentários demonstrando interesse em mais de uma issue, serão todos desconsiderado, tendo os comentários apagados.
-- O nosso código final agora está na branch `master`. 
-- O código anterior da `master`, onde iniciamos nossos desafios, foi movido para a branch `client``
-- Siga as demais orientações em [Contribuindo](https://github.com/danvitoriano/negociacoes/wiki/Contribuindo) e [Ajuda](https://github.com/danvitoriano/negociacoes/wiki/Ajuda)
+- Comentários demonstrando interesse em mais de uma issue, serão desconsiderados, tendo os comentários apagados.
+- O nosso código final está na branch `master`. 
+- Siga as demais orientações em [Contribuindo](https://github.com/danvitoriano/minhas-financas/wiki/Contribuindo) e [Ajuda](https://github.com/danvitoriano/minhas-financas/wiki/Ajuda)
 - Este é um projeto para ser resolvido pelo Github. Dúvidas, e sugestões? Poste nos comentários. Evite e-mails privados. Torne qualquer discussão pública para que todos possam contribuir.
 - Sempre acesse o repositório, verifique as notificações, ative as notificações por e-mail e participe das discussões nos comentários na issues
 - Atente-se ao prazo de resolução das issues.
@@ -29,16 +28,16 @@ MBA FIAP FULL STACK DEVELOPER.
 
 Boa sorte!
 
-## [Contribuindo](https://github.com/danvitoriano/negociacoes/wiki/Contribuindo)
+## [Contribuindo](https://github.com/danvitoriano/minhas-financas/wiki/Contribuindo)
 
 Informações sobre como contribuir com alterações no projeto, resolução de _Issues_, _Code Review_ e criação de _Pull Requests_.
 
-## [Ajuda](https://github.com/danvitoriano/negociacoes/wiki/Ajuda)
+## [Ajuda](https://github.com/danvitoriano/minhas-financas/wiki/Ajuda)
 
 Tópicos sobre utilização de comandos **Git** e repositórios remotos no **Github**:
-* [Git](https://github.com/danvitoriano/negociacoes/wiki/Git)
-* [Github](https://github.com/danvitoriano/negociacoes/wiki/Github)
+* [Git](https://github.com/danvitoriano/minhas-financas/wiki/Git)
+* [Github](https://github.com/danvitoriano/minhas-financas/wiki/Github)
 
-## [Código de Conduta](https://github.com/danvitoriano/negociacoes/wiki/Código-de-Conduta)
+## [Código de Conduta](https://github.com/danvitoriano/minhas-financas/wiki/Código-de-Conduta)
 
 Termos, condições e regras de conduta para manutenção de código open source e relação entre contribuidores.
