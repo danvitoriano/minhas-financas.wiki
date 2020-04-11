@@ -12,7 +12,7 @@ Para fazer o _fork_, você deve primeiro logar na sua conta do Github e em segui
 
 Na tela que se abrirá, selecione a sua conta do GitHub para iniciar o _fork_ do repositório. A cópia pode levar alguns minutos para completar. Enquanto isso, deverá ser exibida uma imagem semelhante a esta:
 
-![Forkando repositório Github](https://imgur.com/C4ShURP)
+![Forkando repositório Github](https://i.imgur.com/C4ShURP.png)
 
 Assim que o _fork_ do repositório tiver sido concluído, você será redirecionado automaticamente para a cópia do repositório na sua conta do GitHub. Você pode confirmar que a cópia foi feita corretamente verificando o status do repositório no canto superior esquerdo da página. O status conterá a mensagem: "_forked from danvitoriano/minhas-financas_".
 
