@@ -28,11 +28,11 @@ O comando `git clone` é a maneira mais comum dos usuários obterem um clone de 
 
 Para clonar o repositório que você forkou no Github, na sua máquina, vá até o terminal de sua preferência e digite o comando:
 
-`git clone https://github.com/seu-nome-de-usuario/negociacoes`
+`git clone https://github.com/seu-nome-de-usuario/minhas-financas`
 
 Para acessar o diretório clonado:
 
-`cd negociacoes`
+`cd minhas-financas`
 
 ## Configurando repositórios remotos: git remote
 
@@ -41,8 +41,8 @@ Como você atuará em um repositório clonado, você deverá configurar dois rep
 O primeiro repositório remoto é chamado de "_origin_", e já deve estar configurado caso você tenha feito o `clone` do seu _fork_ Github. Informe o comando `git remote -v` e verifique se o repositório remoto `origin` aponta para a sua conta e para seu _fork_:
 
 ```bash
-origin	git@github.com:nome-de-usuario/negociacoes.git (fetch)
-origin	git@github.com:nome-de-usuario/negociacoes.git (push)
+origin	git@github.com:nome-de-usuario/minhas-financas.git (fetch)
+origin	git@github.com:nome-de-usuario/minhas-financas.git (push)
 ```
 
 Agora, você deve configurar um repositório remoto que aponte para o repositório original de onde o projeto foi "forkado". O seu repositório forkado se chama "_origin_", e o repositório de onde ele veio, chamará "_upstream_". Com o repositório `upstream` configurado no Git, é possível sincronizar alterações que fazemos em um _fork_ com o repositório original. Isso também permite sincronizar alterações feitas no repositório original com o _fork_.
@@ -50,17 +50,17 @@ Agora, você deve configurar um repositório remoto que aponte para o repositór
 Para adicionar o repositório remoto remoto `upstream` digite o comando no terminal:
 
 ```bash
-git remote add upstream https://github.com/danvitoriano/negociacoes.git
+git remote add upstream https://github.com/danvitoriano/minhas-financas.git
 ```
 
 Agora você tem dois repositórios remotos configurados. Verifique o novo repositório `upstream` especificado para o _fork_:
 
 ```bash
 $ git remote -v
-> origem    https://github.com/nome-usuario/negociacoes.git (fetch)
-> origem    https://github.com/nome-usuario/negociacoes.git (push)
-> upstream  https://github.com/danvitoriano/negociacoes.git (fetch)
-> upstream  https://github.com/danvitoriano/negociacoes.git (push)
+> origem    https://github.com/nome-usuario/minhas-financas.git (fetch)
+> origem    https://github.com/nome-usuario/minhas-financas.git (push)
+> upstream  https://github.com/danvitoriano/minhas-financas.git (fetch)
+> upstream  https://github.com/danvitoriano/minhas-financas.git (push)
 ```
 
 ## Sincronizando o repositório local com o repositório remoto: git pull
@@ -71,7 +71,7 @@ O comando `git pull`  é usado para buscar e fazer download de conteúdo de um r
 git pull origin master
 ```
 
-IMPORTANTE: Para buscar as atualizações que contribuidores publicam no projeto em http://github.com/danvitoriano/negociacoes, você sempre precisa fazer um `git pull upstream master`. As atualizações serão adicionadas na branch do seu _fork_.
+IMPORTANTE: Para buscar as atualizações que contribuidores publicam no projeto em http://github.com/danvitoriano/minhas-financas, você sempre precisa fazer um `git pull upstream master`. As atualizações serão adicionadas na branch do seu _fork_.
 
 ## Exibindo o estado das alterações feitas: git status
 
